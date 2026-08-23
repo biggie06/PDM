@@ -2,8 +2,8 @@
 ============================================================
  PDMS - ML Analysis Engine
  IoT Predictive Maintenance System for Small Rotary Machines
- Author : AGWUNGWU JOSEPH ECHE | BHU/22/04/05/0066
- Supervisor : Dr. Adamu S. Usman | Bingham University, Karu
+ Author : AGWUNGWU JOSEPH ECHE 
+
 ============================================================
 """
 
